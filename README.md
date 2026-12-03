@@ -16,7 +16,7 @@
 
 ## 👋 关于我
 
-我喜欢从真实的小问题出发，动手做出简单、实用的软件。最近的项目涉及 AI 编程助手、音视频整理、手写笔记和校园场馆预约。
+我喜欢从真实的小问题出发，动手做出简单、实用的软件。最近的项目涉及 AI 编程助手、音视频整理、手写笔记、校园工具和计算机硬件实验。
 
 ## 🚀 精选项目
 
@@ -45,6 +45,18 @@
       <sub>Python</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔌 <a href="https://github.com/xiaoyoumi9924/WireBench">WireBench · 微机接口实验助手</a></h3>
+      <p>TDX-PITE 微机接口离线工作台，支持题目智能识别、逐根跳线、8086 汇编参考与故障排查。</p>
+      <sub>JavaScript · 8086 Assembly</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧩 <a href="https://github.com/xiaoyoumi9924/logisim-mips-cpu">Logisim MIPS CPU</a></h3>
+      <p>基于 Logisim-evolution 手搓硬件，从时序基础模块一路搭建到五级流水线 MIPS CPU。</p>
+      <sub>Logisim-evolution</sub>
+    </td>
+  </tr>
 </table>
 
 ## 🧰 项目中使用的技术
@@ -54,7 +66,9 @@
 ![C++20](https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![8086 Assembly](https://img.shields.io/badge/8086%20Assembly-8957E5?style=flat-square)
 ![Logisim](https://img.shields.io/badge/Logisim--evolution-7C6AE6?style=flat-square)
 
 </div>
