@@ -48,7 +48,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🔌 <a href="https://github.com/xiaoyoumi9924/WireBench">WireBench · 微机接口实验助手</a></h3>
-      <p>TDX-PITE 微机接口离线工作台，支持题目智能识别、逐根跳线、8086 汇编参考与故障排查。</p>
+      <p>适用于吉林大学微机系统与接口实验课程（TDX-PITE），支持离线识题、逐根跳线、8086 汇编参考与故障排查。</p>
       <sub>JavaScript · 8086 Assembly</sub>
     </td>
     <td width="50%" valign="top">
